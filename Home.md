@@ -1,0 +1,2 @@
+# Welcome to the Project-Rhino wiki!
+Project Rhino is an Hardware Abstraction Layer for 8051 Microcontroller. One can easily perform various tasks like uart communication, etc. using Project Rhino HAL files 
