@@ -1,1 +1,0 @@
-This is the Manual of Project Rhino
